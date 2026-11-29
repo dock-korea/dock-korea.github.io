@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>바로도크</title>
+  <link>https://barodock.co.kr/</link>
+  <atom:link href="https://barodock.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
+  <description>컨테이너 도크(이동식 도크) 판매, 바로도크</description>
+  <language>ko</language>
+  <lastBuildDate>Mon, 30 Nov 2026 01:00:00 +0900</lastBuildDate>
+  <item>
+    <title>바로도크 | 컨테이너 도크, 이동식 도크 6~15톤 판매 (수동 유압, 2단 분리형)</title>
+    <link>https://barodock.co.kr/</link>
+    <guid isPermaLink="true">https://barodock.co.kr/</guid>
+    <description>컨테이너 도크(이동식 도크) 판매, 바로도크. 도크가 없는 창고·야적장에서 지게차가 컨테이너 안까지 바로 올라갑니다. 기본형과 2단 분리형, 6·8·10·12·15톤, 수동 유압 높이 1.1~1.8m, 폭 2.2m. 가격은 견적 문의로 안내합니다.</description>
+    <pubDate>Mon, 30 Nov 2026 01:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>BaroDock | Mobile Dock Ramps and Container Ramps 6–15 t for Sale</title>
+    <link>https://barodock.co.kr/en/</link>
+    <guid isPermaLink="true">https://barodock.co.kr/en/</guid>
+    <description>BaroDock sells mobile dock ramps (container ramps). Standard and two-section types, 6/8/10/12/15 t, manual hydraulic height 1.1–1.8 m, width 2.2 m.</description>
+    <pubDate>Mon, 30 Nov 2026 01:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>BaroDock | 集装箱登车桥、移动式登车桥 6~15吨出售</title>
+    <link>https://barodock.co.kr/zh/</link>
+    <guid isPermaLink="true">https://barodock.co.kr/zh/</guid>
+    <description>BaroDock出售集装箱登车桥（移动式登车桥）。标准型与两节折叠型，6/8/10/12/15吨，手动液压调节高度1.1~1.8米，宽2.2米。</description>
+    <pubDate>Mon, 30 Nov 2026 01:00:00 +0900</pubDate>
+  </item>
+</channel>
+</rss>
