@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://barodock.co.kr/sitemap.xml
+#DaumWebMasterTool:4eb26cebe0ae4fe66101b1d01ca670a3fa3a171c39a17387541adc1bfe934882:iwMqM3vBlimAAHTqYfhJpg==
