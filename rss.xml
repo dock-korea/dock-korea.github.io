@@ -6,7 +6,7 @@
   <atom:link href="https://barodock.co.kr/rss.xml" rel="self" type="application/rss+xml"/>
   <description>컨테이너 도크(이동식 도크) 판매, 바로도크</description>
   <language>ko</language>
-  <lastBuildDate>Mon, 30 Nov 2026 01:00:00 +0900</lastBuildDate>
+  <lastBuildDate>Tue, 01 Dec 2026 21:00:00 +0900</lastBuildDate>
   <item>
     <title>바로도크 | 컨테이너 도크, 이동식 도크 6~15톤 판매 (수동 유압, 2단 분리형)</title>
     <link>https://barodock.co.kr/</link>
@@ -27,6 +27,13 @@
     <guid isPermaLink="true">https://barodock.co.kr/zh/</guid>
     <description>BaroDock出售集装箱登车桥（移动式登车桥）。标准型与两节折叠型，6/8/10/12/15吨，手动液压调节高度1.1~1.8米，宽2.2米。</description>
     <pubDate>Mon, 30 Nov 2026 01:00:00 +0900</pubDate>
+  </item>
+  <item>
+    <title>BaroDock | 移動式バンニングスロープ・コンテナスロープ 6〜15t 販売（手動油圧・2分割型）</title>
+    <link>https://barodock.co.kr/ja/</link>
+    <guid isPermaLink="true">https://barodock.co.kr/ja/</guid>
+    <description>コンテナスロープ（移動式バンニングスロープ）販売のBaroDock。標準型と2分割型、6/8/10/12/15t、手動油圧で高さ1.1〜1.8m、幅2.2m。</description>
+    <pubDate>Tue, 01 Dec 2026 21:00:00 +0900</pubDate>
   </item>
 </channel>
 </rss>

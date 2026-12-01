@@ -2,26 +2,38 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://barodock.co.kr/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://barodock.co.kr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://barodock.co.kr/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://barodock.co.kr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barodock.co.kr/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://barodock.co.kr/"/>
   </url>
   <url>
     <loc>https://barodock.co.kr/en/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://barodock.co.kr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://barodock.co.kr/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://barodock.co.kr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barodock.co.kr/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://barodock.co.kr/"/>
   </url>
   <url>
     <loc>https://barodock.co.kr/zh/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://barodock.co.kr/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://barodock.co.kr/en/"/>
     <xhtml:link rel="alternate" hreflang="zh-CN" href="https://barodock.co.kr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barodock.co.kr/ja/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://barodock.co.kr/"/>
+  </url>
+  <url>
+    <loc>https://barodock.co.kr/ja/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://barodock.co.kr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://barodock.co.kr/en/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://barodock.co.kr/zh/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://barodock.co.kr/ja/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://barodock.co.kr/"/>
   </url>
 </urlset>
