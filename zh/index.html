@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BaroDock | 集装箱登车桥、移动式登车桥 6~15吨出售</title>
-<meta name="description" content="BaroDock出售集装箱登车桥（移动式登车桥）。在没有装卸平台的仓库和堆场，叉车可直接开进集装箱。两节折叠型与标准型，6/8/10/12/15吨，手动液压调节高度1.1~1.8米，宽2.2米。价格请询价。">
+<meta name="description" content="BaroDock出售集装箱登车桥（移动式登车桥）。在没有装卸平台的仓库和堆场，叉车可直接开进集装箱。两节折叠型与标准型，6/8/10/12/15吨，手动液压调节高度1.1~1.8米，宽2.2米。10吨两节折叠型800万韩元（不含增值税），其他型号价格请咨询。">
 <link rel="canonical" href="https://barodock.co.kr/zh/">
 <link rel="alternate" hreflang="ko" href="https://barodock.co.kr/">
 <link rel="alternate" hreflang="en" href="https://barodock.co.kr/en/">
@@ -112,6 +112,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .types ul{margin:16px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
 .types li{padding:11px 0;border-bottom:1px solid var(--line);font-weight:700}
 .types .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.types p.price{margin-top:18px;font-size:15.5px}
+.types p.price b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
 .btn-o{border-color:var(--ink);color:var(--ink);background:#fff}
 .btn-o:hover{background:var(--concrete)}
 
@@ -153,6 +155,10 @@ button,input,select,textarea{font:inherit;color:inherit}
 .spec li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}
 .spec li span{color:var(--steel)}
 .spec li b{font-weight:700;text-align:right}
+.info .price{margin-top:20px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.info .price span{flex-basis:100%;font-size:15px;font-weight:700;color:var(--steel)}
+.info .price b{font-size:30px;font-weight:800;letter-spacing:-.02em}
+.info .price small{font-size:15px;color:var(--steel)}
 .info .btn{margin-top:24px}
 
 /* 톤수 계산 */
@@ -430,6 +436,7 @@ body{word-break:normal;line-break:strict;font-family:"Pretendard Variable",Prete
             <li>折叠后长5.75米，便于运输和存放</li>
             <li>一台叉车即可在现场展开</li>
           </ul>
+          <p class="price"><b>10吨 800万韩元</b>不含增值税 · 其他吨位价格请咨询</p>
           <div class="acts"><a class="btn btn-b" href="#ask" data-type="两节折叠型">两节折叠型询价</a><a class="btn btn-o" href="#split">查看展开步骤</a></div>
         </figcaption>
       </figure>
@@ -442,6 +449,7 @@ body{word-break:normal;line-break:strict;font-family:"Pretendard Variable",Prete
             <li>无需组装，直接使用</li>
             <li>适合固定在一处长期使用的场地</li>
           </ul>
+          <p class="price"><b>价格请咨询</b>告诉我们吨位，我们为您报价</p>
           <div class="acts"><a class="btn btn-b" href="#ask" data-type="标准型">标准型询价</a><a class="btn btn-o" href="#basic">查看使用步骤</a></div>
         </figcaption>
       </figure>
@@ -648,6 +656,8 @@ body{word-break:normal;line-break:strict;font-family:"Pretendard Variable",Prete
           <li><span>两节折叠型折叠长度</span><b>5.75m</b></li>
           <li><span>升降方式</span><b>手动液压泵（无需电源）</b></li>
         </ul>
+        <p class="price" data-price="10"><span>两节折叠型价格</span><b>800万韩元</b><small>不含增值税 · 标准型价格请咨询</small></p>
+        <p class="price" data-price="ask" hidden><span>价格</span><b>价格请咨询</b><small>告诉我们吨位和类型，我们为您报价</small></p>
         <a class="btn btn-b" href="#ask" id="iAsk">咨询10吨报价</a>
       </div>
     </div>
@@ -718,7 +728,7 @@ body{word-break:normal;line-break:strict;font-family:"Pretendard Variable",Prete
     <h2>规格与图纸</h2>
     <div class="tablebox">
       <table>
-        <thead><tr><th>吨位</th><th>主梁</th><th>台面钢板</th><th>液压调节范围</th><th>轮胎（实心）</th><th>支腿</th><th>长 × 宽</th></tr></thead>
+        <thead><tr><th>吨位</th><th>两节折叠型价格（不含增值税）</th><th>主梁</th><th>台面钢板</th><th>液压调节范围</th><th>轮胎（实心）</th><th>支腿</th><th>长 × 宽</th></tr></thead>
         <tbody id="tb"></tbody>
       </table>
     </div>
@@ -830,7 +840,7 @@ body{word-break:normal;line-break:strict;font-family:"Pretendard Variable",Prete
       <details><summary>怎么移动？</summary><p>带有车轮，用叉车拖动即可。装上随货的牵引杆挂到叉车上。无需固定安装。</p></details>
       <details><summary>用的是什么轮胎？</summary><p>实心轮胎。整体实心橡胶，不会爆胎。6~10吨用600-9，12~15吨用700-9。</p></details>
       <details><summary>可以改颜色吗？</summary><p>可以。标准为蓝色，下单时可按您想要的颜色喷涂。上面的颜色部分有实际做成粉色的两节折叠型照片。实际颜色在生产前用色板确认。</p></details>
-      <details><summary>集装箱登车桥多少钱？</summary><p>价格取决于吨位、标准型或两节折叠型、颜色、数量和收货地点。请在下方留下询价，我们会告知价格和交货时间。</p></details>
+      <details><summary>集装箱登车桥多少钱？</summary><p>10吨两节折叠型为800万韩元（不含增值税）。其他吨位和标准型价格请咨询。请在下方留下询价，我们会告知价格和到货日期。</p></details>
       <details><summary>集装箱登车桥有多重？</summary><p>以10吨两节折叠型为准，每台约2.6吨。带有车轮，可用叉车拖动。</p></details>
       <details><summary>两节折叠型折叠后有多大？</summary><p>折叠后长5.75米、宽2.2米、高2.06米（10吨）。展开后长11.3米。</p></details>
     </div>
@@ -899,11 +909,13 @@ body{word-break:normal;line-break:strict;font-family:"Pretendard Variable",Prete
     12: {frame:"200×100×4矩管 5根",           plate:"5mm", h:"1.2 ~ 1.8m", tire:"700-9", leg:"2个 + 辅助2个"},
     15: {frame:"200×100×5矩管 5根",           plate:"6mm", h:"1.2 ~ 1.8m", tire:"700-9", leg:"2个 + 辅助2个"}
   };
+  // 가격 (부가세 별도, 2단 분리형). 없는 톤수는 「가격 문의」
+  var P = {10: "800万韩元"};
   var $ = function(id){ return document.getElementById(id); };
 
   // 규격표
   $("tb").innerHTML = order.map(function(t){
-    return '<tr data-ton="'+t+'"><td>'+t+'吨</td><td>'+S[t].frame+'</td><td>'+S[t].plate+'</td><td>'+S[t].h+'</td><td>'+S[t].tire+'</td><td>'+S[t].leg+'</td><td>11.3m × 2.2m</td></tr>';
+    return '<tr data-ton="'+t+'"><td>'+t+'吨</td><td>'+(P[t] || "价格请咨询")+'</td><td>'+S[t].frame+'</td><td>'+S[t].plate+'</td><td>'+S[t].h+'</td><td>'+S[t].tire+'</td><td>'+S[t].leg+'</td><td>11.3m × 2.2m</td></tr>';
   }).join("");
 
   function pick(t){
@@ -917,6 +929,7 @@ body{word-break:normal;line-break:strict;font-family:"Pretendard Variable",Prete
     $("iWhy").textContent = D[t].why;
     $("iCap").textContent = t + "吨";
     $("iAsk").textContent = "咨询" + t + "吨报价";
+    document.querySelectorAll("[data-price]").forEach(function(e){ e.hidden = (e.dataset.price === "10") !== (+t === 10); });
     $("liftTxt").textContent = "叉车 + 货物 最多" + t + "吨";
     // 톤수가 커질수록 지게차 그림도 조금 커집니다
     var s = 0.82 + order.indexOf(+t) * 0.09;
