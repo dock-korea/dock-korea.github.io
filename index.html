@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>바로도크 | 컨테이너 도크, 이동식 도크 6~15톤 판매 (수동 유압, 2단 분리형)</title>
-<meta name="description" content="컨테이너 도크(이동식 도크) 판매, 바로도크. 도크가 없는 창고·야적장에서 지게차가 컨테이너 안까지 바로 올라갑니다. 2단 분리형과 기본형, 6·8·10·12·15톤, 수동 유압 높이 1.1~1.8m, 폭 2.2m. 가격은 견적 문의로 안내합니다.">
+<meta name="description" content="컨테이너 도크(이동식 도크) 판매, 바로도크. 도크가 없는 창고·야적장에서 지게차가 컨테이너 안까지 바로 올라갑니다. 2단 분리형과 기본형, 6·8·10·12·15톤, 수동 유압 높이 1.1~1.8m, 폭 2.2m. 10톤 2단 분리형 800만 원(부가세 별도), 그 밖은 가격 문의.">
 <link rel="canonical" href="https://barodock.co.kr/">
 <link rel="alternate" hreflang="ko" href="https://barodock.co.kr/">
 <link rel="alternate" hreflang="en" href="https://barodock.co.kr/en/">
@@ -112,6 +112,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .types ul{margin:16px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
 .types li{padding:11px 0;border-bottom:1px solid var(--line);font-weight:700}
 .types .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.types p.price{margin-top:18px;font-size:15.5px}
+.types p.price b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
 .btn-o{border-color:var(--ink);color:var(--ink);background:#fff}
 .btn-o:hover{background:var(--concrete)}
 
@@ -153,6 +155,10 @@ button,input,select,textarea{font:inherit;color:inherit}
 .spec li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}
 .spec li span{color:var(--steel)}
 .spec li b{font-weight:700;text-align:right}
+.info .price{margin-top:20px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.info .price span{flex-basis:100%;font-size:15px;font-weight:700;color:var(--steel)}
+.info .price b{font-size:30px;font-weight:800;letter-spacing:-.02em}
+.info .price small{font-size:15px;color:var(--steel)}
 .info .btn{margin-top:24px}
 
 /* 톤수 계산 */
@@ -427,6 +433,7 @@ footer a:hover{color:#fff;text-decoration:underline}
             <li>접으면 길이 5.75m라 운반과 보관이 쉬움</li>
             <li>지게차 한 대로 현장에서 펼침</li>
           </ul>
+          <p class="price"><b>10톤 800만 원</b>부가세 별도 · 다른 톤수는 가격 문의</p>
           <div class="acts"><a class="btn btn-b" href="#ask" data-type="2단 분리형">2단 분리형 견적 문의</a><a class="btn btn-o" href="#split">펼치는 순서 보기</a></div>
         </figcaption>
       </figure>
@@ -439,6 +446,7 @@ footer a:hover{color:#fff;text-decoration:underline}
             <li>조립 없이 바로 사용</li>
             <li>한곳에 두고 계속 쓰는 현장에</li>
           </ul>
+          <p class="price"><b>가격 문의</b>톤수를 알려 주시면 안내해 드립니다</p>
           <div class="acts"><a class="btn btn-b" href="#ask" data-type="기본형">기본형 견적 문의</a><a class="btn btn-o" href="#basic">쓰는 순서 보기</a></div>
         </figcaption>
       </figure>
@@ -645,6 +653,8 @@ footer a:hover{color:#fff;text-decoration:underline}
           <li><span>2단 분리형 접은 길이</span><b>5.75m</b></li>
           <li><span>올리는 방식</span><b>수동 유압 펌프 (전기 필요 없음)</b></li>
         </ul>
+        <p class="price" data-price="10"><span>2단 분리형 가격</span><b>800만 원</b><small>부가세 별도 · 기본형은 가격 문의</small></p>
+        <p class="price" data-price="ask" hidden><span>가격</span><b>가격 문의</b><small>톤수와 종류를 알려 주시면 안내해 드립니다</small></p>
         <a class="btn btn-b" href="#ask" id="iAsk">10톤 견적 문의하기</a>
       </div>
     </div>
@@ -715,7 +725,7 @@ footer a:hover{color:#fff;text-decoration:underline}
     <h2>규격과 도면</h2>
     <div class="tablebox">
       <table>
-        <thead><tr><th>톤수</th><th>주 뼈대</th><th>바닥 철판</th><th>유압 높이 조절</th><th>바퀴 (솔리드)</th><th>받침 다리</th><th>길이 × 폭</th></tr></thead>
+        <thead><tr><th>톤수</th><th>2단 분리형 가격 (부가세 별도)</th><th>주 뼈대</th><th>바닥 철판</th><th>유압 높이 조절</th><th>바퀴 (솔리드)</th><th>받침 다리</th><th>길이 × 폭</th></tr></thead>
         <tbody id="tb"></tbody>
       </table>
     </div>
@@ -827,7 +837,7 @@ footer a:hover{color:#fff;text-decoration:underline}
       <details><summary>옮길 때는 어떻게 하나요?</summary><p>바퀴가 달려 있어 지게차로 끌어서 옮깁니다. 같이 오는 견인봉을 끼워 지게차에 걸면 됩니다. 고정 공사는 하지 않습니다.</p></details>
       <details><summary>바퀴는 어떤 타이어인가요?</summary><p>솔리드 타이어입니다. 속이 꽉 찬 고무라 펑크가 나지 않습니다. 6~10톤은 600-9, 12·15톤은 700-9 규격입니다.</p></details>
       <details><summary>색상을 바꿀 수 있나요?</summary><p>네. 기본은 파랑이고, 주문할 때 원하는 색으로 칠해서 만듭니다. 위 색상 칸에서 실제로 핑크로 만든 2단 분리형 사진을 보실 수 있습니다. 실제 색은 주문 전에 색 견본으로 확인해 드립니다.</p></details>
-      <details><summary>컨테이너 도크 가격은 얼마인가요?</summary><p>톤수, 기본형과 2단 분리형, 색상, 수량, 받으실 곳에 따라 달라집니다. 아래 견적 문의를 남겨 주시면 가격과 받는 날짜를 안내해 드립니다.</p></details>
+      <details><summary>컨테이너 도크 가격은 얼마인가요?</summary><p>10톤 2단 분리형은 800만 원입니다(부가세 별도). 다른 톤수와 기본형은 가격 문의로 안내해 드립니다. 아래 견적 문의를 남겨 주시면 가격과 받는 날짜를 알려 드립니다.</p></details>
       <details><summary>컨테이너 도크 무게는 얼마나 되나요?</summary><p>10톤 2단 분리형 기준으로 한 대에 약 2.6톤입니다. 바퀴가 있어 지게차로 끌어 옮깁니다.</p></details>
       <details><summary>2단 분리형은 접으면 얼마나 줄어드나요?</summary><p>접으면 길이 5.75m, 폭 2.2m, 높이 2.06m입니다(10톤 기준). 펼치면 11.3m가 됩니다.</p></details>
     </div>
@@ -896,11 +906,13 @@ footer a:hover{color:#fff;text-decoration:underline}
     12: {frame:"200×100×4 각관 5줄",           plate:"5mm", h:"1.2 ~ 1.8m", tire:"700-9", leg:"2개 + 보조 2개"},
     15: {frame:"200×100×5 각관 5줄",           plate:"6mm", h:"1.2 ~ 1.8m", tire:"700-9", leg:"2개 + 보조 2개"}
   };
+  // 가격 (부가세 별도, 2단 분리형). 없는 톤수는 「가격 문의」
+  var P = {10: "800만 원"};
   var $ = function(id){ return document.getElementById(id); };
 
   // 규격표
   $("tb").innerHTML = order.map(function(t){
-    return '<tr data-ton="'+t+'"><td>'+t+'톤</td><td>'+S[t].frame+'</td><td>'+S[t].plate+'</td><td>'+S[t].h+'</td><td>'+S[t].tire+'</td><td>'+S[t].leg+'</td><td>11.3m × 2.2m</td></tr>';
+    return '<tr data-ton="'+t+'"><td>'+t+'톤</td><td>'+(P[t] || "가격 문의")+'</td><td>'+S[t].frame+'</td><td>'+S[t].plate+'</td><td>'+S[t].h+'</td><td>'+S[t].tire+'</td><td>'+S[t].leg+'</td><td>11.3m × 2.2m</td></tr>';
   }).join("");
 
   function pick(t){
@@ -914,6 +926,7 @@ footer a:hover{color:#fff;text-decoration:underline}
     $("iWhy").textContent = D[t].why;
     $("iCap").textContent = t + "톤";
     $("iAsk").textContent = t + "톤 견적 문의하기";
+    document.querySelectorAll("[data-price]").forEach(function(e){ e.hidden = (e.dataset.price === "10") !== (+t === 10); });
     $("liftTxt").textContent = "지게차 + 짐 " + t + "톤까지";
     // 톤수가 커질수록 지게차 그림도 조금 커집니다
     var s = 0.82 + order.indexOf(+t) * 0.09;
