@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BaroDock | 移動式バンニングスロープ・コンテナスロープ 6〜15t 販売（手動油圧・2分割型）</title>
-<meta name="description" content="コンテナスロープ（移動式バンニングスロープ）販売のBaroDock。ドックのない倉庫やヤードで、フォークリフトがそのままコンテナの中まで入れます。2分割型と標準型、6/8/10/12/15t、手動油圧で高さ1.1〜1.8m、幅2.2m。価格はお見積りでご案内します。">
+<meta name="description" content="コンテナスロープ（移動式バンニングスロープ）販売のBaroDock。ドックのない倉庫やヤードで、フォークリフトがそのままコンテナの中まで入れます。2分割型と標準型、6/8/10/12/15t、手動油圧で高さ1.1〜1.8m、幅2.2m。10tの2分割型は800万ウォン（付加価値税別）、ほかは価格お問い合わせ。">
 <link rel="canonical" href="https://barodock.co.kr/ja/">
 <link rel="alternate" hreflang="ko" href="https://barodock.co.kr/">
 <link rel="alternate" hreflang="en" href="https://barodock.co.kr/en/">
@@ -112,6 +112,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 .types ul{margin:16px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}
 .types li{padding:11px 0;border-bottom:1px solid var(--line);font-weight:700}
 .types .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.types p.price{margin-top:18px;font-size:15.5px}
+.types p.price b{display:block;font-size:26px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
 .btn-o{border-color:var(--ink);color:var(--ink);background:#fff}
 .btn-o:hover{background:var(--concrete)}
 
@@ -153,6 +155,10 @@ button,input,select,textarea{font:inherit;color:inherit}
 .spec li{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px solid var(--line);font-size:16px}
 .spec li span{color:var(--steel)}
 .spec li b{font-weight:700;text-align:right}
+.info .price{margin-top:20px;display:flex;flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.info .price span{flex-basis:100%;font-size:15px;font-weight:700;color:var(--steel)}
+.info .price b{font-size:30px;font-weight:800;letter-spacing:-.02em}
+.info .price small{font-size:15px;color:var(--steel)}
 .info .btn{margin-top:24px}
 
 /* 톤수 계산 */
@@ -432,6 +438,7 @@ h1,h2,h3,summary,.lead{word-break:auto-phrase}
             <li>折りたたむと長さ5.75mで、運搬・保管が簡単</li>
             <li>フォークリフト1台で現場で展開</li>
           </ul>
+          <p class="price"><b>10t 800万ウォン</b>付加価値税別 · ほかのトン数は価格お問い合わせ</p>
           <div class="acts"><a class="btn btn-b" href="#ask" data-type="2分割型">2分割型のお見積り</a><a class="btn btn-o" href="#split">展開の手順を見る</a></div>
         </figcaption>
       </figure>
@@ -444,6 +451,7 @@ h1,h2,h3,summary,.lead{word-break:auto-phrase}
             <li>組み立て不要ですぐ使える</li>
             <li>同じ場所で使い続ける現場に</li>
           </ul>
+          <p class="price"><b>価格はお問い合わせ</b>トン数をお知らせいただければご案内します</p>
           <div class="acts"><a class="btn btn-b" href="#ask" data-type="標準型">標準型のお見積り</a><a class="btn btn-o" href="#basic">使い方を見る</a></div>
         </figcaption>
       </figure>
@@ -650,6 +658,8 @@ h1,h2,h3,summary,.lead{word-break:auto-phrase}
           <li><span>2分割型の折りたたみ長さ</span><b>5.75m</b></li>
           <li><span>昇降方式</span><b>手動油圧ポンプ（電源不要）</b></li>
         </ul>
+        <p class="price" data-price="10"><span>2分割型の価格</span><b>800万ウォン</b><small>付加価値税別 · 標準型は価格お問い合わせ</small></p>
+        <p class="price" data-price="ask" hidden><span>価格</span><b>価格はお問い合わせ</b><small>トン数と種類をお知らせいただければご案内します</small></p>
         <a class="btn btn-b" href="#ask" id="iAsk">10tのお見積りを依頼</a>
       </div>
     </div>
@@ -720,7 +730,7 @@ h1,h2,h3,summary,.lead{word-break:auto-phrase}
     <h2>仕様と図面</h2>
     <div class="tablebox">
       <table>
-        <thead><tr><th>トン数</th><th>主桁</th><th>床面鋼板</th><th>油圧による高さ調整</th><th>車輪（ソリッド）</th><th>支持脚</th><th>長さ × 幅</th></tr></thead>
+        <thead><tr><th>トン数</th><th>2分割型の価格（付加価値税別）</th><th>主桁</th><th>床面鋼板</th><th>油圧による高さ調整</th><th>車輪（ソリッド）</th><th>支持脚</th><th>長さ × 幅</th></tr></thead>
         <tbody id="tb"></tbody>
       </table>
     </div>
@@ -832,7 +842,7 @@ h1,h2,h3,summary,.lead{word-break:auto-phrase}
       <details><summary>移動はどうしますか？</summary><p>車輪が付いているので、フォークリフトで引いて移動します。付属の牽引バーを取り付けてフォークリフトに掛けるだけです。固定工事は不要です。</p></details>
       <details><summary>車輪はどんなタイヤですか？</summary><p>ソリッドタイヤです。中まで詰まったゴムなのでパンクしません。6〜10tは600-9、12・15tは700-9です。</p></details>
       <details><summary>色は変えられますか？</summary><p>はい。標準は青で、ご注文時にご希望の色で塗装して製作します。上の色の欄で、実際にピンクで製作した2分割型の写真をご覧いただけます。実際の色はご注文前に色見本で確認していただきます。</p></details>
-      <details><summary>コンテナスロープの価格はいくらですか？</summary><p>トン数、標準型か2分割型か、色、台数、お届け先によって変わります。下のフォームからお見積りを依頼いただければ、価格と納期をご案内します。</p></details>
+      <details><summary>コンテナスロープの価格はいくらですか？</summary><p>10tの2分割型は800万ウォン（付加価値税別）です。ほかのトン数と標準型は価格をお問い合わせください。下のお見積りフォームからご連絡いただければ、価格とお届け日をご案内します。</p></details>
       <details><summary>コンテナスロープの重さはどのくらいですか？</summary><p>10t・2分割型で1台あたり約2.6tです。車輪付きなので、フォークリフトで牽引して移動します。</p></details>
       <details><summary>2分割型は折りたたむとどのくらいの大きさになりますか？</summary><p>折りたたむと長さ5.75m、幅2.2m、高さ2.06mです（10t基準）。展開すると11.3mになります。</p></details>
     </div>
@@ -901,11 +911,13 @@ h1,h2,h3,summary,.lead{word-break:auto-phrase}
     12: {frame:"200×100×4 角パイプ5本",           plate:"5mm", h:"1.2 ~ 1.8m", tire:"700-9", leg:"2本 + 補助2本"},
     15: {frame:"200×100×5 角パイプ5本",           plate:"6mm", h:"1.2 ~ 1.8m", tire:"700-9", leg:"2本 + 補助2本"}
   };
+  // 가격 (부가세 별도, 2단 분리형). 없는 톤수는 「가격 문의」
+  var P = {10: "800万ウォン"};
   var $ = function(id){ return document.getElementById(id); };
 
   // 규격표
   $("tb").innerHTML = order.map(function(t){
-    return '<tr data-ton="'+t+'"><td>'+t+'t</td><td>'+S[t].frame+'</td><td>'+S[t].plate+'</td><td>'+S[t].h+'</td><td>'+S[t].tire+'</td><td>'+S[t].leg+'</td><td>11.3m × 2.2m</td></tr>';
+    return '<tr data-ton="'+t+'"><td>'+t+'t</td><td>'+(P[t] || "価格はお問い合わせ")+'</td><td>'+S[t].frame+'</td><td>'+S[t].plate+'</td><td>'+S[t].h+'</td><td>'+S[t].tire+'</td><td>'+S[t].leg+'</td><td>11.3m × 2.2m</td></tr>';
   }).join("");
 
   function pick(t){
@@ -919,6 +931,7 @@ h1,h2,h3,summary,.lead{word-break:auto-phrase}
     $("iWhy").textContent = D[t].why;
     $("iCap").textContent = t + "t";
     $("iAsk").textContent = t + "tのお見積りを依頼";
+    document.querySelectorAll("[data-price]").forEach(function(e){ e.hidden = (e.dataset.price === "10") !== (+t === 10); });
     $("liftTxt").textContent = "フォークリフト + 荷物 " + t + "tまで";
     // 톤수가 커질수록 지게차 그림도 조금 커집니다
     var s = 0.82 + order.indexOf(+t) * 0.09;
